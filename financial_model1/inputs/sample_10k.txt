@@ -1,0 +1,45 @@
+ACME CORP — ANNUAL REPORT ON FORM 10-K
+Fiscal Year Ended December 31, 2024
+
+================================================================================
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS
+================================================================================
+
+OVERVIEW
+
+Acme Corp delivered revenue of $650 million in fiscal 2024, representing growth
+of 12% year-over-year. We are entering fiscal 2025 with a more cautious outlook
+given macroeconomic headwinds and intensifying competition in enterprise software.
+
+FISCAL 2025 OUTLOOK AND GUIDANCE
+
+Revenue Growth: We expect revenue growth to moderate to approximately 7% to 9%
+in fiscal 2025, down from 12% in fiscal 2024. This reflects longer enterprise
+sales cycles, increased competition, and FX headwinds of approximately 100-150bps.
+
+Gross Margin: We anticipate gross margins to be broadly stable in the 54%-56%
+range, consistent with fiscal 2024 levels.
+
+EBITDA Margins: EBITDA margins are expected to contract by approximately 150 to
+200 basis points in fiscal 2025 as we accelerate investment in sales headcount
+and R&D. We expect to return to margin expansion in fiscal 2026.
+
+Capital Expenditures: We are raising capex guidance for fiscal 2025 to $55
+million to $60 million, up from $40 million in fiscal 2024, driven by a planned
+data center expansion to support AI infrastructure requirements.
+
+SHAREHOLDER RETURNS
+
+On February 14, 2025, our Board approved a new $200 million share repurchase
+program to be executed over the next 24 months.
+
+RISK FACTORS
+
+Competition: Several well-capitalized competitors have entered our core markets.
+We expect pricing pressure to intensify over the next 12-18 months.
+
+Macroeconomic Conditions: Elevated interest rates and potential recessionary
+pressures may cause enterprise customers to delay technology spending.
+
+Talent: We expect compensation costs to increase approximately 8-10% in fiscal
+2025 as we work to attract and retain key engineering and sales personnel.
